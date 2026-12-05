@@ -99,3 +99,7 @@ in the driver are made up.
 ## Licence
 
 BSD 3-Clause. See `LICENSE`.
+
+## AI assistance
+
+Written with the help of Claude (Anthropic).
